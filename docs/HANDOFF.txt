@@ -1,0 +1,46 @@
+HAND-OFF: vwtools -> Portfolio Website
+======================================
+
+STATUS: Git repo initialized, initial commit done.
+NEXT: Push to GitHub (public), record demo, integrate into website.
+
+STEP 1 — Push to GitHub
+------------------------
+  gh repo create vwtools --public --source=. --push
+  OR:
+  git remote add origin https://github.com/YOURUSERNAME/vwtools.git
+  git branch -M main
+  git push -u origin main
+
+STEP 2 — Record 30-second demo
+-------------------------------
+  Use a real 5-10 min video for authentic segment counts.
+  Run: vwtools process talk.mp4
+  Screen-capture the terminal output with Rich spinners.
+  See VIDEO-SCRIPT.txt in this folder for timing breakdown.
+  Upload to YouTube, grab the URL.
+
+STEP 3 — Create icon
+---------------------
+  64x64 PNG at: c:\Code\Websites\_mine\public\images\vwtools.png
+  Style: terminal/CLI aesthetic (dark bg, green text, or monochrome)
+
+STEP 4 — Add to website
+------------------------
+  File: c:\Code\Websites\_mine\index.html
+  Insert the HTML from: docs/portfolio-snippet.html
+  Place it after the last <article class="work-item"> block.
+  Update PLACEHOLDER URLs with real YouTube + GitHub links.
+
+STEP 5 — Deploy
+----------------
+  cd c:\Code\Websites\_mine
+  npm run build
+  Deploy to hosting (Vercel, Netlify, etc.)
+
+FILES IN THIS HAND-OFF
+-----------------------
+  docs/portfolio-snippet.html   HTML block ready to paste into index.html
+  docs/video-script.txt         30-second demo timing and overlay text
+  README.md                     Install/usage docs (already done)
+  docs/DEMO.md                  Before/after examples (already done)
