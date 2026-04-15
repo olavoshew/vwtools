@@ -19,7 +19,7 @@ Raw video in, content package out. Extracts audio, transcribes with Whisper, and
 ### Setup
 
 ```bash
-git clone https://github.com/your-username/vwtools.git
+git clone https://github.com/olavoshew/vwtools.git
 cd vwtools
 python -m venv .venv
 .venv\Scripts\activate   # Windows

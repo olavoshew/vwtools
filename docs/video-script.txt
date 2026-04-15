@@ -13,7 +13,7 @@ TIME    ON SCREEN                                       TEXT OVERLAY
 0:20    "Done" rule + three file paths listed            "Three files. One command."
 0:23    Quick cut: open chapters.md (timestamped)
 0:26    Quick cut: open description.md (title+hashtags)
-0:28    Black screen                                     "github.com/YOURUSERNAME/vwtools"
+0:28    Black screen                                     "github.com/olavoshew/vwtools"
 
 RECORDING TIPS
 - Use a real 5-10 min video so segment count looks real

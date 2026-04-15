@@ -8,7 +8,7 @@ STEP 1 — Push to GitHub
 ------------------------
   gh repo create vwtools --public --source=. --push
   OR:
-  git remote add origin https://github.com/YOURUSERNAME/vwtools.git
+  git remote add origin https://github.com/olavoshew/vwtools.git
   git branch -M main
   git push -u origin main
 
